@@ -1,0 +1,6 @@
+{
+  "name": "Youstina · 21.12 Birthday Gift",
+  "description": "An animated birthday scrapbook and interactive love letter for Animator Youstina celebrating her 19th birthday on December 21.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
